@@ -1,0 +1,16 @@
+{
+  "trained_on": "2026-02-22 11:42:51.832395",
+  "accuracy": 0.9886,
+  "features": [
+    "N",
+    "P",
+    "K",
+    "ph",
+    "rainfall"
+  ],
+  "classes": [
+    "Healthy",
+    "Moderate",
+    "Poor"
+  ]
+}

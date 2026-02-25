@@ -1,0 +1,23 @@
+{
+  "trained_on": "2026-02-22 11:42:52.909677",
+  "accuracy": 1.0,
+  "features": [
+    "Nitrogen",
+    "Potassium",
+    "Phosphorous",
+    "Temparature",
+    "Humidity",
+    "Moisture",
+    "Soil Type",
+    "Crop Type"
+  ],
+  "classes": [
+    "10-26-26",
+    "14-35-14",
+    "17-17-17",
+    "20-20",
+    "28-28",
+    "DAP",
+    "Urea"
+  ]
+}

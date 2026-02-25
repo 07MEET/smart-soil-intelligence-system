@@ -1,0 +1,15 @@
+{
+  "trained_on": "2026-02-22 11:42:52.684379",
+  "r2": 0.9919,
+  "mae": 0.0913,
+  "features": [
+    "N",
+    "P",
+    "K",
+    "ph",
+    "rainfall",
+    "temperature",
+    "humidity",
+    "crop_encoded"
+  ]
+}

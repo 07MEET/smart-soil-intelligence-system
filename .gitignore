@@ -1,0 +1,27 @@
+# API Keys - never upload these
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+
+# Trained model files (too large for GitHub)
+models/*.joblib
+
+# Raw datasets (too large for GitHub)
+data/raw/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PyCharm settings
+.idea/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
